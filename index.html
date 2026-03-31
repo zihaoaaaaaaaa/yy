@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>for yybabe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="phone-shell fade-in">
+      <header class="top-bar">
+        <h1>for yybabe</h1>
+      </header>
+
+      <section class="chat-stage">
+        <div id="chat-window" class="chat-window" aria-live="polite"></div>
+      </section>
+
+      <div class="bottom-panel">
+        <div class="quick-row" aria-label="quick prompts">
+          <button class="quick-btn" data-quick="我有点累">我有点累</button>
+          <button class="quick-btn" data-quick="我不太行">我不太行</button>
+          <button class="quick-btn" data-quick="我想你了">我想你了</button>
+        </div>
+
+        <form id="chat-form" class="chat-input-wrap">
+          <input
+            id="chat-input"
+            class="chat-input"
+            type="text"
+            placeholder="send me a line..."
+            autocomplete="off"
+            maxlength="120"
+          />
+          <button class="soft-btn send-btn" type="submit">send</button>
+        </form>
+
+        <footer class="footer">
+          <button id="secret-trigger" class="link-like">tap here, quietly</button>
+          <p id="secret-message" class="secret" aria-live="polite"></p>
+        </footer>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
